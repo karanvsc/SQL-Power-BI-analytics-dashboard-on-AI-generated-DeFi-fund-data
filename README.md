@@ -384,9 +384,8 @@ defi-fund-sql-analytics/
 │   ├── Q7.xlsx                      ← Capital Flows
 │   └── Q8.xlsx                      ← Fund Scorecard
 │
-└── dashboard/
-    ├── dashboard_screenshot.png
-    └── dashboard.pdf
+└── dashboard
+└── dashboard.pdf
 ```
 
 ---
@@ -397,7 +396,6 @@ defi-fund-sql-analytics/
 |---|---|
 | SQLite | Database engine |
 | DB Browser for SQLite | Query development and testing |
-| Python (pandas) | Data preparation |
 | Power BI Desktop | Dashboard and visualisation |
 
 ---
